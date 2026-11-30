@@ -1,0 +1,46 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: XTO.VowClipboard
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: XTO Pty Ltd
+PublisherUrl: https://vowapps.com
+PublisherSupportUrl: https://vowapps.com/support
+PrivacyUrl: https://vowapps.com/privacy
+Author: XTO Pty Ltd
+PackageName: "Vow Clipboard"
+PackageUrl: https://vowapps.com/clipboard-manager
+License: Freeware
+LicenseUrl: https://vowapps.com/terms
+Copyright: Copyright (c) 2026 XTO Pty Ltd
+ShortDescription: "Everything you copy, saved, searchable and one hotkey away"
+Description: |-
+  A fast, private clipboard history for Windows. Text, links, formatting, screenshots and files are kept across restarts, found in a second (even the words inside screenshots) and pasted back exactly as copied. Encrypted on disk, never uploaded.
+  Vow Clipboard quietly keeps everything you copy: text, links, screenshots and files. Press Ctrl+` in any program, type a few letters, press Enter, and it is pasted right where you were typing. The history is encrypted on your PC and nothing is uploaded.
+
+  Features:
+  - Quick paste at your cursor: One hotkey opens a search box where you are typing. Enter pastes into that program and you carry on.
+  - Finds anything you copied: Words, "exact phrases", exclusions, the source app, and even the words inside screenshots, read on your PC.
+  - Pastes back exactly: Bold, links and tables from Word, Excel, Outlook and browsers come back as copied, or as plain text when you prefer.
+  - Keeps secrets out: Honours password managers and private windows, and spots card numbers, keys and generated passwords to hide or delete them.
+  - Encrypted on disk: The history is encrypted with AES-256-GCM, with the key protected by your Windows account. It never leaves your PC.
+  - Pins and snippets: Keep favourites forever, with placeholders like {date}, {clipboard} and {cursor} that fill in as you paste.
+
+  Free: Your last 50 copies, kept across restarts; Quick paste anywhere with Ctrl+`; Search, including text inside screenshots; 5 pins with snippet placeholders; 25 smart actions a day (resets at midnight); Encryption and every privacy feature.
+  Unlimited ($4.95 once, no subscription): Your whole history, kept as long as you like; Regex, app, type and date search filters; Unlimited pins in your own collections; Unlimited text tools, merges and queues; Backup, restore and export to text or CSV; One payment, yours for life on 2 PCs.
+
+  No ads, no bundled software, no account. Works on Windows 10 (1809 or later) or Windows 11, 64-bit.
+Moniker: vow-clipboard-manager
+Tags:
+- clipboard-manager
+- clipboard-manager-for-windows
+- clipboard-history
+- windows-clipboard-history
+- win-v-alternative
+- copy-paste-history
+- paste-plain-text
+- clipboard-history-windows-11
+- ocr-clipboard
+- private-clipboard-manager
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0
